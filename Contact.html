@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Franz Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo" title="Back to Home"><img src="pictures/Logo.png" alt="Franz Logo"></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="AboutMe.html">About Me</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="Resume.html">Resume</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="Contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle light and dark theme">🌙</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Franz Mark De Jesus</span>
+        <h1>Contact <span class="gradient-text">Me</span></h1>
+        <p>Have a project or opportunity in mind? Send a message and I'll get back to you.</p>
+      </div>
+    </div>
+
+    <section style="padding-top:20px">
+      <div class="container contact-grid">
+
+        <div class="card reveal">
+          <h3>Contact Information</h3>
+          <ul class="info-list">
+            <li><span class="ico">📧</span><div><small>Email</small><a href="mailto:dejesusmark75@gmail.com">dejesusmark75@gmail.com</a></div></li>
+            <li><span class="ico">📞</span><div><small>Phone</small><a href="tel:09689502884">09689502884</a></div></li>
+            <li><span class="ico">📍</span><div><small>Location</small>Pampanga, Philippines</div></li>
+          </ul>
+          <h3>Follow Me</h3>
+          <div class="socials">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/FranzMarkDejesus" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <h3>Send a Message</h3>
+          <form id="contactForm">
+            <label for="name">Name</label>
+            <input id="name" type="text" required placeholder="Your name">
+            <label for="email">Email</label>
+            <input id="email" type="email" required placeholder="you@example.com">
+            <label for="message">Message</label>
+            <textarea id="message" required placeholder="How can I help?"></textarea>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 Franz. All rights reserved.</footer>
+  <script src="site.js"></script>
+  <script>
+    // Opens the visitor's email app with the message filled in.
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = document.getElementById("name").value;
+      var email = document.getElementById("email").value;
+      var msg = document.getElementById("message").value;
+      var body = msg + "\n\nFrom: " + name + " (" + email + ")";
+      window.location.href = "mailto:dejesusmark75@gmail.com?subject=" +
+        encodeURIComponent("Portfolio message from " + name) + "&body=" + encodeURIComponent(body);
+    });
+  </script>
+</body>
+</html>

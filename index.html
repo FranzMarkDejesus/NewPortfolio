@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Franz Mark F De Jesus - Front-end and Back-end Developer portfolio.">
+  <title>Franz Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo" title="Back to Home"><img src="pictures/Logo.png" alt="Franz Logo"></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="AboutMe.html">About Me</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="Resume.html">Resume</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle light and dark theme">🌙</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">👋 Hello</span>
+          <h1>I'm <span class="gradient-text">Franz Mark F De Jesus</span></h1>
+          <div class="typing">I'm a <span id="typed"></span><i class="cursor"></i></div>
+          <p class="lead">A rising developer on a continuous journey of growth, building clean, useful and good-looking web experiences.</p>
+          <div class="btn-row">
+            <a href="Contact.html" class="btn btn-primary">Hire Me!</a>
+            <a href="project.html" class="btn btn-ghost">View Projects →</a>
+          </div>
+        </div>
+        <div class="hero-img"><img src="pictures/Profile%202.jpg" alt="Franz Profile"></div>
+      </div>
+    </div>
+
+    <section class="alt">
+      <div class="container">
+        <div class="section-head reveal"><span>Skills</span><h2>Technologies I Use</h2></div>
+        <div class="tech-grid">
+          <div class="card tech reveal"><div class="icon">🍃</div><h3>MongoDB</h3></div>
+          <div class="card tech reveal"><div class="icon">🗄️</div><h3>NoSQL</h3></div>
+          <div class="card tech reveal"><div class="icon">🌐</div><h3>HTML</h3></div>
+          <div class="card tech reveal"><div class="icon">🎨</div><h3>CSS</h3></div>
+          <div class="card tech reveal"><div class="icon">⚡</div><h3>JavaScript</h3></div>
+          <div class="card tech reveal"><div class="icon">☕</div><h3>Java</h3></div>
+          <div class="card tech reveal"><div class="icon">🐘</div><h3>PHP</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials hidden for now. To bring them back, delete this comment's start and end markers.
+    <section>
+      <div class="container">
+        <div class="section-head reveal"><span>Feedback</span><h2>Testimonials</h2></div>
+        <div class="grid-3">
+          <div class="card testi reveal"><img src="pictures/satwinder.jpg" alt="Satrinder Jeerh"><h3>Satrinder Jeerh</h3><p>Project</p></div>
+          <div class="card testi reveal"><img src="pictures/karl.jpg" alt="Karl Guico"><h3>Karl Guico</h3><p>UX Designer</p></div>
+          <div class="card testi reveal"><img src="pictures/redge.jpg" alt="Redge Galang"><h3>Redge Galang</h3><p>Web Developer</p></div>
+        </div>
+      </div>
+    </section>
+    -->
+
+    <section class="cta">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2>Let's build something great together</h2>
+          <p>Have a project or an opportunity in mind? I'd love to hear about it.</p>
+          <a href="Contact.html" class="btn">Get in touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 Franz. All rights reserved.</footer>
+
+  <script src="site.js"></script>
+  <script>
+    var roles = ["Front-end Developer", "Back-end Developer", "Lifelong Learner"];
+    var typed = document.getElementById("typed");
+    var r = 0, c = 0, deleting = false;
+    function type() {
+      var word = roles[r];
+      typed.textContent = word.slice(0, c);
+      if (!deleting && c < word.length) c++;
+      else if (!deleting) { deleting = true; return setTimeout(type, 1400); }
+      else if (c > 0) c--;
+      else { deleting = false; r = (r + 1) % roles.length; }
+      setTimeout(type, deleting ? 45 : 90);
+    }
+    type();
+  </script>
+</body>
+</html>

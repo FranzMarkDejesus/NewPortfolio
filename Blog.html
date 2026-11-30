@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Franz Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo" title="Back to Home"><img src="pictures/Logo.png" alt="Franz Logo"></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="AboutMe.html">About Me</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="Resume.html">Resume</a></li>
+        <li><a href="Blog.html" class="active">Blog</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle light and dark theme">🌙</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Welcome to My Blog</span>
+        <h1>Sharing My <span class="gradient-text">Developer Journey</span></h1>
+        <p>Thoughts, tutorials, coding experiences, and everything I learn along the way.</p>
+      </div>
+    </div>
+
+    <section style="padding-top:20px">
+      <div class="container">
+        <div class="section-head reveal"><span>Read</span><h2>Latest Posts</h2></div>
+        <div class="grid-3">
+          <article class="card post reveal">
+            <img src="pictures/Full_stack%20Picture.png" alt="My Journey as a Full Stack Developer">
+            <div class="post-body">
+              <h3>My Journey as a Full Stack Developer</h3>
+              <p>A reflection on how I started learning web development and the challenges I faced.</p>
+              <a class="more" href="Fullstackblog.html">Read More →</a>
+            </div>
+          </article>
+          <article class="card post reveal">
+            <img src="pictures/Coding.jpg" alt="Why I Love Coding">
+            <div class="post-body">
+              <h3>Why I Love Coding</h3>
+              <p>Exploring the power of JavaScript and how it makes websites interactive.</p>
+              <a class="more" href="WhyiloveCoding.html">Read More →</a>
+            </div>
+          </article>
+          <article class="card post reveal">
+            <img src="pictures/Portfolio.jpg" alt="Building My Portfolio Website">
+            <div class="post-body">
+              <h3>Building My Portfolio Website</h3>
+              <p>Behind the scenes of designing and developing my personal portfolio.</p>
+              <a class="more" href="Blog_Portfolio_Blog.html">Read More →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" style="padding-top:0">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2>Want to talk code?</h2>
+          <p>Questions, ideas or collaboration, I'd love to hear from you.</p>
+          <a href="Contact.html" class="btn">Contact Me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 Franz. All rights reserved.</footer>
+  <script src="site.js"></script>
+</body>
+</html>
